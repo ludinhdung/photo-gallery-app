@@ -1,10 +1,14 @@
-import { Button } from "antd";
+import ImageUpload from "@/components/ImageUpload";
+import ImageGallery from "@/components/ImageGallery";
+import Title from "antd/es/typography/Title";
+import { Row, Col, Flex } from "antd";
 
 export default function Home() {
   return (
-    <div>
-      <h1>Photo Gallery App</h1>
-      <Button type="primary">Click me</Button>
-    </div>
+    <Flex vertical>
+      <Title className="text-center">Photo Gallery</Title>
+      <ImageUpload />
+      <ImageGallery />
+    </Flex>
   );
 }
